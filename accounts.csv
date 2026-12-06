@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 account_id,holder_name,account_type,country,risk_score
 ACC001,Holder 001,individual,AE,0.63
 ACC002,Holder 002,individual,US,0.76
@@ -24,3 +25,31 @@ ACC022,Holder 022,individual,GB,0.88
 ACC023,Holder 023,individual,GB,0.51
 ACC024,Holder 024,individual,GB,0.72
 ACC025,Holder 025,business,AE,0.59
+=======
+account_id,holder_name,account_type,country,risk_score
+ACC001,Holder 001,individual,AE,0.63
+ACC002,Holder 002,individual,US,0.76
+ACC003,Holder 003,individual,GB,0.33
+ACC004,Holder 004,individual,US,0.53
+ACC005,Holder 005,business,AE,0.65
+ACC006,Holder 006,individual,US,0.82
+ACC007,Holder 007,business,US,0.42
+ACC008,Holder 008,individual,US,0.61
+ACC009,Holder 009,individual,AE,0.15
+ACC010,Holder 010,individual,US,0.23
+ACC011,Holder 011,business,PK,0.18
+ACC012,Holder 012,individual,PK,0.86
+ACC013,Holder 013,individual,PK,0.8
+ACC014,Holder 014,business,AE,0.61
+ACC015,Holder 015,business,GB,0.48
+ACC016,Holder 016,individual,US,0.89
+ACC017,Holder 017,business,US,0.49
+ACC018,Holder 018,individual,AE,0.18
+ACC019,Holder 019,business,GB,0.48
+ACC020,Holder 020,individual,PK,0.26
+ACC021,Holder 021,business,AE,0.65
+ACC022,Holder 022,individual,GB,0.88
+ACC023,Holder 023,individual,GB,0.51
+ACC024,Holder 024,individual,GB,0.72
+ACC025,Holder 025,business,AE,0.59
+>>>>>>> 25d6609ec73e59e2a249092d6a7ecee3d6aab4c8
