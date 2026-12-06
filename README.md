@@ -1,5 +1,3 @@
-# Fraud-Ring-Detecting-Circular-Transaction-Patterns-with-Neo4j
-Exploratory graph-analytics project modeling bank transactions as a Neo4j property graph, using Cypher and community detection to surface suspicious transaction cycles ( Influenced by by Neo4j's fraud/KYC use cases.)
 # FraudRing — Graph-Based Fraud Detection with Neo4j
 
 A beginner-level project that models bank transactions as a **property graph** in Neo4j and uses **community detection** to surface suspicious, tightly-connected clusters of accounts (fraud rings).
